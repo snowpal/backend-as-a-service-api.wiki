@@ -1,5 +1,3 @@
-# Snowpal APIs to save time, money and effort
-
 In this conversation, Krish from Snowpal introduces their backend as a service APIs and explains how they can help companies reduce time to market for applications. He highlights the versatility of their APIs, which can be used across various industries and for different types of problems. Krish emphasizes the importance of focusing on core customer problems and not spending unnecessary time and resources on building backend systems. He shares Snowpal’s journey and how they developed their APIs to solve their own challenges. Krish also provides an overview of specific APIs and discusses the benefits of leveraging Snowpal’s services for quick and efficient solutions.
 
 ## Takeaways
