@@ -8,7 +8,7 @@ Note: You can license our APIs to run in your own infrastructure or pay by reque
 
 We've all used Status Update Apps, and while a lot of them are fairly decent and help provide a reasonable sense of what a team is working on, they rarely go beyond the basics. This is primarily because the APIs they rely on are built to serve a rather basic set of requirements.
 
-https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f88b502-8a32-435d-8723-4a5b30061452_3224x760.png
+![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f88b502-8a32-435d-8723-4a5b30061452_3224x760.png)
 
 # Highlights
 
