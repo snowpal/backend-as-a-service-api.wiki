@@ -53,7 +53,6 @@ Here are some of the features supported by Access Control List API.
     
 -   Control Access on Resources by granting (one or more) Roles to Teams.
     
-
 `You can subscribe to one of our other APIs to create Resources, and control access to those resources by leveraging this API. Or, you can use your existing resources that are managed by your existing systems. Both options work just fine.`
 
 # Walkthrough of our APIs
