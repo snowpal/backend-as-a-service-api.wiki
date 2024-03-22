@@ -30,7 +30,7 @@ How you leverage this API depends on your needs. Build a Slack App, or a Native 
 
 You can subscribe to the API by clicking "View Purchase Options". When you do this, you will be redirected to a Registration Page where you will be asked to enter some details. It should take no more than a few seconds, and once you've done that, we will send you an email with the API Key.
 
-This email should take about 5 minutes to reach your inbox. If you do not see the email after a few minutes, check your spam folder. Do not hesitate to reach out to us if you need help.
+`This email should take about 5 minutes to reach your inbox. If you do not see the email after a few minutes, check your spam folder. Do not hesitate to reach out to us if you need help.`
 
 # API Features
 
