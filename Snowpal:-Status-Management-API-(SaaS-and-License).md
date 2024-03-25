@@ -80,6 +80,10 @@ We are working tirelessly towards creating numerous pieces of documentation. For
 
 - [Postman Workspace](https://status-api.snowpal.com/)
 
+## API Product Video Presentation
+
+https://www.youtube.com/watch?v=PSBSVoXpb0Q
+
 ## Products integrating Snowpal APIs
 
 Here’s a [list](https://products.snowpal.com/i/141295766/products-integrating-snowpal-apis) of a few Web and Mobile Apps that leverage the Snowpal APIs.
