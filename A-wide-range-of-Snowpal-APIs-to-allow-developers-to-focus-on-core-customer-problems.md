@@ -2,8 +2,6 @@
 
 We have added more APIs since the time of this write up and recording. Check out [aws.snowpal.com](http://aws.snowpal.com/) for the latest list.
 
-Note: You can license our APIs to run in your own infrastructure or pay by request/subscription on AWS Marketplace. The choice is yours.
-
 ## Introduction
 
 Snowpal offers a range of APIs to handle backend tasks, allowing developers to focus on core customer problems. The APIs cover various industries and domains, providing solutions for different types of applications. The Building Blocks API is industry-agnostic and a good starting point for generic problems. Content Management API and Project Management API are more domain-specific. The Conversation API enables in-app chat functionality, while the Classroom API caters to the EdTech industry. The Status API helps manage team performance and collaboration. Snowpal's APIs have a large number of endpoints, constantly growing to address more problems. Getting started with the APIs is quick and easy.
