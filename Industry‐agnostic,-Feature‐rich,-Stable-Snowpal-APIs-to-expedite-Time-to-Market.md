@@ -32,7 +32,7 @@ This presentation provides an overview of Snowpal's products, features, and APIs
 
 ## Video
 
-https://youtu.be/FdiEeinwCCA
+Check out on [Youtube](https://youtu.be/FdiEeinwCCA).
 
 ## Transcript
 
