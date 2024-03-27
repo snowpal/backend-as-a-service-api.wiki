@@ -18,4 +18,4 @@ Integrating [Snowpal APIs](http://saas.snowpal.com/) will save you a tremendous 
 
 This video is a _lighthearted_ take in explaining our value proposition!
 
-https://youtu.be/3C331ZMQWic
+Check out on [Youtube](https://youtu.be/3C331ZMQWic).
