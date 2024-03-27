@@ -76,9 +76,9 @@ Given that the API has hundreds of endpoints to satisfy a plethora of needs, it'
     
 # Walkthrough of our APIs
 
-[Introduction](https://youtu.be/JuoL1krdscY)
+- [Introduction](https://youtu.be/JuoL1krdscY)
 
-[Products & Features](https://youtu.be/uAIu-1Fz7Fg)
+- [Products & Features](https://youtu.be/uAIu-1Fz7Fg)
 
 ## Documentation
 
@@ -90,7 +90,7 @@ We are working tirelessly towards creating numerous pieces of documentation. For
 
 ## API Product Video
 
-[Presentation](https://www.youtube.com/watch?v=PSBSVoXpb0Q)
+- [Presentation](https://www.youtube.com/watch?v=PSBSVoXpb0Q)
 
 ## Products integrating Snowpal APIs
 
