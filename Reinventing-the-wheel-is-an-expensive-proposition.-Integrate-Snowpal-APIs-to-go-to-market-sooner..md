@@ -10,7 +10,7 @@ This is true even if you are a Managed Services provider, & if you work on Fixed
 
 ----
 
-> Many a times, we’ve seen software providers reinvent the wheel without actually realizing they are doing so. Even if the solution you are building comes across as entirely unique, _or even disruptive,_ remember that many (_read:_ most) facets of it tend to be rather generic (_certainly more generic than you may expect for it to be)._
+`Many a times, we’ve seen software providers reinvent the wheel without actually realizing they are doing so. Even if the solution you are building comes across as entirely unique, _or even disruptive,_ remember that many (_read:_ most) facets of it tend to be rather generic (_certainly more generic than you may expect for it to be).`
 
 Integrating [Snowpal APIs](http://saas.snowpal.com/) will save you a tremendous amount of time, energy, effort, money and risk as we provide just about all the necessary building blocks necessary to get your systems up and running in the quickest time possible.
 
