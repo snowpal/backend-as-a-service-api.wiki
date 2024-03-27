@@ -46,7 +46,7 @@ Snowpal offers a range of APIs to handle backend tasks, allowing developers to f
 
 ## Video
 
-Check out on [Youtube](https://youtu.be/JuoL1krdscY)
+Check out on [Youtube](https://youtu.be/JuoL1krdscY).
 
 ## Transcript
 
