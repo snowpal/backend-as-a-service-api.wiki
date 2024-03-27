@@ -10,6 +10,7 @@ Focusing on core customer problems is crucial, and Snowpal’s APIs allow compan
 By leveraging Snowpal’s APIs, companies can quickly and efficiently build solutions and bring them to market.
 
 ## Chapters
+
 00:00 Introduction and Overview
 
 01:26 APIs for Various Industries and Problems
