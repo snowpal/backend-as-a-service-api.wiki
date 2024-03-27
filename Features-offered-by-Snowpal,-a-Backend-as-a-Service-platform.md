@@ -40,7 +40,7 @@ This conversation provides an overview of the features offered by Snowpal, a bac
 
 ## Video
 
-https://youtu.be/L-XFGglpzfQ
+Check out on [Youtube](https://youtu.be/L-XFGglpzfQ).
 
 ## Transcript
 
