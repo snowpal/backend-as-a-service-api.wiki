@@ -32,7 +32,7 @@ Krish discusses the process of building a new software solution and highlights t
 
 ## Video
 
-https://youtu.be/KONvm8VY_tg
+Check out on [Youtube](https://youtu.be/KONvm8VY_tg)
 
 ## Transcript
 
