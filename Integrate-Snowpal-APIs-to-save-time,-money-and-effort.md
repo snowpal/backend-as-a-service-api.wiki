@@ -49,7 +49,7 @@ By leveraging Snowpal's APIs, companies can quickly and efficiently build soluti
 
 ## Video
 
-https://youtu.be/0fqXcm3e3EY?feature=shared
+Check out on [Youtube](https://youtu.be/0fqXcm3e3EY?feature=shared)
 
 ## Subscribe on AWS Marketplace
 
