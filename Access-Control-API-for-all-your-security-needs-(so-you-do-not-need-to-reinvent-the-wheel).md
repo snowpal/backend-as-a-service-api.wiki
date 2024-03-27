@@ -32,7 +32,7 @@ Krish discusses the importance of access control in software development. It hig
 
 ## Video
 
-https://youtu.be/fIWeRPdzxSk
+Check out on [Youtube](https://youtu.be/fIWeRPdzxSk).
 
 ## Transcript
 
