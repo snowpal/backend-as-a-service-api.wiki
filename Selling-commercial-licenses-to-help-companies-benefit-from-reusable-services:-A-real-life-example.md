@@ -2,11 +2,11 @@
 
 Once the podcast analyzing the real life example (mentioned in the video below) is published, we’ll leave a reference to it here.
 
+<img src="https://github.com/snowpal/backend-as-a-service-api/assets/35121418/236492d2-18c9-4e49-8331-cf85b6ddede8" alt="selling" width="850"/>
+
 ## Video
 
 Check out on [Youtube](https://youtu.be/16Feff0gQkI).
-
-## Transcript
 
 ## Transcript
 
