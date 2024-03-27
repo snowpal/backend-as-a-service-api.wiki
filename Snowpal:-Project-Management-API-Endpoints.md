@@ -273,5 +273,3 @@ https://gateway.snowpal.com/users/delete-account
 https://gateway.snowpal.com/app/latest-version
 https://gateway.snowpal.com/app/status
 ```
-
-<img src="https://github.com/snowpal/backend-as-a-service-api/assets/35121418/363fedbb-ccd2-4062-a2a5-5786a9cddc5c" width="850"/>
