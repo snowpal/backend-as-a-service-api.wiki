@@ -69,27 +69,9 @@ After bags are added to resources, (end) user can provide values to those attrib
 
 # Walkthrough of our APIs
 
-## A high level introduction: Integrate, Build, Succeed
+- [Introduction](https://youtu.be/JuoL1krdscY)
 
-https://vimeo.com/878858286
-
-## Products & Features
-
-### Part 1: Introduction
-
-https://vimeo.com/878858296
-
-### Part 2: Our APIs
-
-https://vimeo.com/878858316
-
-### Part 3: Terminologies
-
-https://vimeo.com/878858336
-
-### Part 4: Some of our features
-
-https://vimeo.com/878858348
+- [Products & Features](https://youtu.be/uAIu-1Fz7Fg)
 
 ## Documentation
 
@@ -99,9 +81,9 @@ We are working tirelessly towards creating numerous pieces of documentation. For
     
 -   [Postman Workspace](https://custom-attribution-api.snowpal.com/)
 
-## API Product Video Presentation
+## API Product Video
 
-https://www.youtube.com/watch?v=PSBSVoXpb0Q
+- [Presentation](https://www.youtube.com/watch?v=PSBSVoXpb0Q)
 
 ## Products integrating Snowpal APIs
 
