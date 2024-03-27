@@ -32,4 +32,5 @@ Balancing verticals (specific solutions) and horizontals (platform layers) is cr
 
 ## Podcast
 
-https://open.spotify.com/episode/6HqdSsiqU9W5zMuJLp2L6U
+Check out on [Spotify](https://open.spotify.com/episode/6HqdSsiqU9W5zMuJLp2L6U
+).
