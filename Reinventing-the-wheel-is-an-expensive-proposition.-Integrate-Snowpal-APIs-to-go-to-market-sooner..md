@@ -14,8 +14,8 @@ This is true even if you are a Managed Services provider, & if you work on Fixed
 
 Integrating [Snowpal APIs](http://saas.snowpal.com/) will save you a tremendous amount of time, energy, effort, money and risk as we provide just about all the necessary building blocks necessary to get your systems up and running in the quickest time possible.
 
-This video is a _lighthearted_ take in explaining our value proposition!
-
 ## Video
+
+This video is a _lighthearted_ take in explaining our value proposition!
 
 https://youtu.be/3C331ZMQWic
