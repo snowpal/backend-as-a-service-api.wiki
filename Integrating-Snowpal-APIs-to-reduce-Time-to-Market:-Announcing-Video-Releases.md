@@ -30,7 +30,7 @@ This conversation discusses the upcoming release of videos showcasing how to lev
 
 ## Video
 
-https://youtu.be/F8T78IoQM8A
+Check out on [Youtube](https://youtu.be/F8T78IoQM8A).
 
 ## Transcript
 
