@@ -2,9 +2,7 @@
 
 We launched our first B2B product recently, and the APIs are now available for integration. This took a lot of commitment and effort from our team (_no surprises there)_, and I figured it was worth sharing the journey. Hope it helps you (_if we known some of this before we started, it would have helped us)_.
 
-[](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg)
-
-<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg" width="650"/>
+<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg" width="400"/>
 
 A brief history of our company.
 
