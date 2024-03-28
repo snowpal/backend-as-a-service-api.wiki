@@ -75,7 +75,7 @@ _Let's break down what the above method does step by step:_
     
 7.  It persists the changes made to the object by calling a method `persist`, passing `self` (which refers to the current object) to it.
     
-8.  Finally, it returns `self`` which allows method chaining or simply returning the object after the onboarding process is completed.
+8.  Finally, it returns `self` which allows method chaining or simply returning the object after the onboarding process is completed.
     
 
 Overall, this method handles the onboarding process for AWS subscribers, updating various attributes of an object and associating subscription details with it.
