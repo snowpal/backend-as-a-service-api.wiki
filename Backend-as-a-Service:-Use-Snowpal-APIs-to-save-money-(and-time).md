@@ -2,7 +2,7 @@
 
 Say, you are implementing a Checklist feature (_for one of your products, or for your clients if you are a Managed Services team)_ that looks like what we have on our [Web App](https://snowpal.com/).
 
-<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc41888-132b-43b9-89e7-b8670ec97847_1346x944.png" width="400"/>
+<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc41888-132b-43b9-89e7-b8670ec97847_1346x944.png" width="600"/>
 
 It will require you to do a few things —
 
