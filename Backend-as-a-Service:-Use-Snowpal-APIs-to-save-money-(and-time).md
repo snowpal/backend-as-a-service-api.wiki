@@ -4,11 +4,6 @@ Say, you are implementing a Checklist feature (_for one of your products, or for
 
 <img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc41888-132b-43b9-89e7-b8670ec97847_1346x944.png" width="400"/>
 
-
-[](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc41888-132b-43b9-89e7-b8670ec97847_1346x944.png)
-
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc41888-132b-43b9-89e7-b8670ec97847_1346x944.png)
-
 It will require you to do a few things —
 
 1.  Create UI/UX designs to share with product team.
