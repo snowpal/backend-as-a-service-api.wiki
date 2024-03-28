@@ -18,7 +18,7 @@ So, we asked ourselves if we should make life a tad easier for other organizatio
 
 That’s when we decided we would foray into the B2B market. _It was about time._
 
-[](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6c890e5-0a1a-407d-a46c-6b3694994892_300x300.png)
+![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6c890e5-0a1a-407d-a46c-6b3694994892_300x300.png)
 
 We changed our priorities, altered our RoadMap, and shifted gears to building our very first B2B product! Were we a bit overwhelmed? _Maybe._ But it was hard to tell as we were super thrilled and all we could feel was the excitement of doing something we hadn’t done before (_not for ourselves, that is)._
 
