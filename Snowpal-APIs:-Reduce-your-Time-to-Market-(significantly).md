@@ -10,6 +10,6 @@ Clients that use our services do not need to worry about a number of things. Her
 
 - **Quick Start to Development:** Begin solving their first business problem and writing the initial lines of code for their Web App, Mobile App, or Microservice within minutes, with the majority of the backend heavy lifting handled by us.
 
-In summary, they can achieve their goals with 50% or less of the effort required compared to traditional approaches.
+Long story short, they need to do 50% or less of what they would otherwise have needed to do.
 
 > Integrate our APIs. Accelerate time to market significantly. 
