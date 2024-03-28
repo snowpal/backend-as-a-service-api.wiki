@@ -79,5 +79,5 @@ _Let's break down what the above method does step by step:_
     
 
 Overall, this method handles the onboarding process for AWS subscribers, updating various attributes of an object and associating subscription details with it.
-
-_Have more questions_? Reach out to [us](mailto:varun@snowpal.xyz?subject=Need%20help%20with%20AWS%20Marketplace%20API%20Onboarding) and we would be happy to help.
+----
+> _Have more questions_? Reach out to [us](mailto:varun@snowpal.xyz?subject=Need%20help%20with%20AWS%20Marketplace%20API%20Onboarding) and we would be happy to help.
