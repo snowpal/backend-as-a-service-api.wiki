@@ -28,4 +28,4 @@ The idea of building a rich set of APIs for other companies to consume was exhil
 
 Okay, now that we had clarity on what we wanted to do, the next logical question was: _how to go about doing it?_ And most importantly, where to start.
 
-Well, that’s another article, and for another day. This has been a long journey. You sure didn’t expect me to cover all of that in one go, and in a single article, _did you?_ :)
+Well, that’s another article, and for another day. This has been a long journey.
