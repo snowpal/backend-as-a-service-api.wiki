@@ -24,7 +24,7 @@ It will require you to do a few things —
 
 Those are few of the main steps (_and there’s more to that list)._ Let’s take a look at some of disadvantages with this old fashioned approach, if you will, but before we do that, let’s take a quick look at what some of the [endpoints](https://building-blocks-api.snowpal.com/) look like for the Checklist feature above.
 
-<img src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb18bfc7a-9a54-4358-a222-13be12b0b959_786x1374.png" width="600"/>
+<img src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb18bfc7a-9a54-4358-a222-13be12b0b959_786x1374.png" width="400"/>
 
 We support Checklists at every level of the Snowpal content hierarchy so there are a lot more endpoints (_one set for every resource to handle the nuances totaling over 70)_ but the list above should give an idea of the breadth of a feature that might look rather simple at first.
 
