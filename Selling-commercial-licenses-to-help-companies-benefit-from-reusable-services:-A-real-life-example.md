@@ -1,7 +1,5 @@
 > Snowpal API: Even disparate systems have many things in common and there is plenty of benefit in being able to reuse what is already available and stable.
 
-Once the podcast analyzing the real life example (mentioned in the video below) is published, we’ll leave a reference to it here.
-
 <img src="https://github.com/snowpal/backend-as-a-service-api/assets/35121418/236492d2-18c9-4e49-8331-cf85b6ddede8" alt="selling" width="850"/>
 
 ## Video
