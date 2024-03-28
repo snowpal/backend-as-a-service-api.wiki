@@ -14,7 +14,7 @@ If you are an AWS user, the easiest thing for you to do is go to the [Snowpal Pr
     
 -   Click _View purchase options_
     
--   Hit _Subscrib_e (you may be asked by AWS to sign in)
+-   Hit _Subscribe_ (you may be asked by AWS to sign in)
     
 -   You will be redirected to a Snowpal _Registration_ Page where you will be asked to enter some basic details (will take less than 30 seconds).
     
@@ -22,9 +22,6 @@ If you are an AWS user, the easiest thing for you to do is go to the [Snowpal Pr
     
 -   Use that Key, and start building!
     
-
-[](http://aws.snowpal.com/)
-
 ![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80eafa4f-1134-4cd1-8967-a140afc4a439_1494x2050.png)
 
 ### Other API Hubs
