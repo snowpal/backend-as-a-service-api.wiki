@@ -20,15 +20,13 @@ That’s when we decided we would foray into the B2B market. _It was about time.
 
 [](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6c890e5-0a1a-407d-a46c-6b3694994892_300x300.png)
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6c890e5-0a1a-407d-a46c-6b3694994892_300x300.png)
-
 We changed our priorities, altered our RoadMap, and shifted gears to building our very first B2B product! Were we a bit overwhelmed? _Maybe._ But it was hard to tell as we were super thrilled and all we could feel was the excitement of doing something we hadn’t done before (_not for ourselves, that is)._
 
 The idea of building a rich set of APIs for other companies to consume was exhilarating to say the least. By doing this, we would allow other teams to get their product offerings out to market a whole lot sooner. The idea, _as depicated in the simple diagram below,_ was quite simple — no matter the client, they should all be able to leverage the power of our APIs.
 
 [](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fe0388d-7ae9-4a30-a7de-798bd24354f0_900x900.png)
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fe0388d-7ae9-4a30-a7de-798bd24354f0_900x900.png)
+<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg" width="400"/>
 
 Okay, now that we had clarity on what we wanted to do, the next logical question was: _how to go about doing it?_ And most importantly, where to start.
 
