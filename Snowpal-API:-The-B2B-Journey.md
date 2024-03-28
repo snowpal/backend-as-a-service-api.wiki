@@ -4,7 +4,7 @@ We launched our first B2B product recently, and the APIs are now available for i
 
 [](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg)
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg)
+<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9353da-87b0-4b82-a6ff-ab1e12b9c0e6_1200x1200.jpeg" width="650"/>
 
 A brief history of our company.
 
