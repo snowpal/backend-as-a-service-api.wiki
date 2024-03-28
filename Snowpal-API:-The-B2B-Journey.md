@@ -24,7 +24,7 @@ We changed our priorities, altered our RoadMap, and shifted gears to building ou
 
 The idea of building a rich set of APIs for other companies to consume was exhilarating to say the least. By doing this, we would allow other teams to get their product offerings out to market a whole lot sooner. The idea, _as depicated in the simple diagram below,_ was quite simple — no matter the client, they should all be able to leverage the power of our APIs.
 
-![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fe0388d-7ae9-4a30-a7de-798bd24354f0_900x900.png)
+<img src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fe0388d-7ae9-4a30-a7de-798bd24354f0_900x900.png" width="400"/>
 
 Okay, now that we had clarity on what we wanted to do, the next logical question was: _how to go about doing it?_ And most importantly, where to start.
 
