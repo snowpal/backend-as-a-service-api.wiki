@@ -30,7 +30,5 @@
 
 Check out on [YouTube](https://youtu.be/JuoL1krdscY).
 
-## Transcript
-
-[A_High_Level_Introduction_Integrate_Build_Succeed.pdf](https://github.com/snowpal/backend-as-a-service-api/files/14843554/A_High_Level_Introduction_Integrate_Build_Succeed.pdf)
+> [Transcript](https://github.com/snowpal/backend-as-a-service-api/files/14843554/A_High_Level_Introduction_Integrate_Build_Succeed.pdf)
 
